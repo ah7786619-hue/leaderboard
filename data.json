@@ -1,0 +1,286 @@
+{
+ "updated": "2026-12-14T01:00",
+ "exam": {
+  "date": "2027-06-20",
+  "days": 188
+ },
+ "totals": {
+  "students": 742,
+  "active_week": 318,
+  "study_hours_week": 1260
+ },
+ "leaders": {
+  "week": [
+   {
+    "name": "سلمى أ.",
+    "track": "علمي علوم",
+    "value": 410,
+    "badges": "🔰🛡🔥🎯"
+   },
+   {
+    "name": "يوسف م.",
+    "track": "علمي رياضة",
+    "value": 388,
+    "badges": "🔰🔥⏱"
+   },
+   {
+    "name": "منة ع.",
+    "track": "أدبي",
+    "value": 350,
+    "badges": "🔰🎯"
+   },
+   {
+    "name": "كريم ح.",
+    "track": "علمي علوم",
+    "value": 301,
+    "badges": "🔰🔥"
+   },
+   {
+    "name": "ندى ص.",
+    "track": "علمي رياضة",
+    "value": 260,
+    "badges": "🔰"
+   },
+   {
+    "name": "عمر ط.",
+    "track": "أزهري",
+    "value": 222,
+    "badges": "🔰"
+   },
+   {
+    "name": "هبة ف.",
+    "track": "أدبي",
+    "value": 180,
+    "badges": ""
+   },
+   {
+    "name": "مصطفى ر.",
+    "track": "علمي رياضة",
+    "value": 150,
+    "badges": ""
+   }
+  ],
+  "score": [
+   {
+    "name": "سلمى أ.",
+    "track": "علمي علوم",
+    "value": 4820,
+    "badges": "🔰🛡🔥🎯"
+   },
+   {
+    "name": "يوسف م.",
+    "track": "علمي رياضة",
+    "value": 4410,
+    "badges": "🔰🔥⏱"
+   },
+   {
+    "name": "منة ع.",
+    "track": "أدبي",
+    "value": 3980,
+    "badges": "🔰🎯"
+   },
+   {
+    "name": "كريم ح.",
+    "track": "علمي علوم",
+    "value": 3555,
+    "badges": "🔰🔥"
+   },
+   {
+    "name": "ندى ص.",
+    "track": "علمي رياضة",
+    "value": 3120,
+    "badges": "🔰"
+   },
+   {
+    "name": "عمر ط.",
+    "track": "أزهري",
+    "value": 2890,
+    "badges": "🔰"
+   },
+   {
+    "name": "هبة ف.",
+    "track": "أدبي",
+    "value": 2410,
+    "badges": ""
+   },
+   {
+    "name": "مصطفى ر.",
+    "track": "علمي رياضة",
+    "value": 2105,
+    "badges": ""
+   }
+  ],
+  "study": [
+   {
+    "name": "سلمى أ.",
+    "track": "علمي علوم",
+    "value": 1260,
+    "badges": "🔰🛡🔥🎯"
+   },
+   {
+    "name": "يوسف م.",
+    "track": "علمي رياضة",
+    "value": 1105,
+    "badges": "🔰🔥⏱"
+   },
+   {
+    "name": "منة ع.",
+    "track": "أدبي",
+    "value": 980,
+    "badges": "🔰🎯"
+   },
+   {
+    "name": "كريم ح.",
+    "track": "علمي علوم",
+    "value": 870,
+    "badges": "🔰🔥"
+   },
+   {
+    "name": "ندى ص.",
+    "track": "علمي رياضة",
+    "value": 760,
+    "badges": "🔰"
+   },
+   {
+    "name": "عمر ط.",
+    "track": "أزهري",
+    "value": 640,
+    "badges": "🔰"
+   },
+   {
+    "name": "هبة ف.",
+    "track": "أدبي",
+    "value": 500,
+    "badges": ""
+   },
+   {
+    "name": "مصطفى ر.",
+    "track": "علمي رياضة",
+    "value": 410,
+    "badges": ""
+   }
+  ],
+  "camps": [
+   {
+    "name": "سلمى أ.",
+    "track": "علمي علوم",
+    "value": 14,
+    "badges": "🔰🛡🔥🎯"
+   },
+   {
+    "name": "يوسف م.",
+    "track": "علمي رياضة",
+    "value": 11,
+    "badges": "🔰🔥⏱"
+   },
+   {
+    "name": "منة ع.",
+    "track": "أدبي",
+    "value": 9,
+    "badges": "🔰🎯"
+   },
+   {
+    "name": "كريم ح.",
+    "track": "علمي علوم",
+    "value": 7,
+    "badges": "🔰🔥"
+   },
+   {
+    "name": "ندى ص.",
+    "track": "علمي رياضة",
+    "value": 6,
+    "badges": "🔰"
+   },
+   {
+    "name": "عمر ط.",
+    "track": "أزهري",
+    "value": 4,
+    "badges": "🔰"
+   },
+   {
+    "name": "هبة ف.",
+    "track": "أدبي",
+    "value": 3,
+    "badges": ""
+   },
+   {
+    "name": "مصطفى ر.",
+    "track": "علمي رياضة",
+    "value": 2,
+    "badges": ""
+   }
+  ],
+  "streak": [
+   {
+    "name": "سلمى أ.",
+    "track": "علمي علوم",
+    "value": 41,
+    "badges": "🔰🛡🔥🎯"
+   },
+   {
+    "name": "يوسف م.",
+    "track": "علمي رياضة",
+    "value": 33,
+    "badges": "🔰🔥⏱"
+   },
+   {
+    "name": "منة ع.",
+    "track": "أدبي",
+    "value": 29,
+    "badges": "🔰🎯"
+   },
+   {
+    "name": "كريم ح.",
+    "track": "علمي علوم",
+    "value": 21,
+    "badges": "🔰🔥"
+   },
+   {
+    "name": "ندى ص.",
+    "track": "علمي رياضة",
+    "value": 18,
+    "badges": "🔰"
+   },
+   {
+    "name": "عمر ط.",
+    "track": "أزهري",
+    "value": 12,
+    "badges": "🔰"
+   },
+   {
+    "name": "هبة ف.",
+    "track": "أدبي",
+    "value": 9,
+    "badges": ""
+   },
+   {
+    "name": "مصطفى ر.",
+    "track": "علمي رياضة",
+    "value": 7,
+    "badges": ""
+   }
+  ]
+ },
+ "tracks": [
+  {
+   "name": "علمي علوم",
+   "students": 260,
+   "score": 182000
+  },
+  {
+   "name": "علمي رياضة",
+   "students": 240,
+   "score": 171500
+  },
+  {
+   "name": "أدبي",
+   "students": 170,
+   "score": 99800
+  },
+  {
+   "name": "أزهري",
+   "students": 72,
+   "score": 40200
+  }
+ ]
+}

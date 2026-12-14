@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جيل المهام الصعبة — لوحة الشرف</title>
+<meta name="description" content="ترتيب الطلبة وساعات المذاكرة وأبطال المعسكرات في جيل المهام الصعبة، 3 ثانوي 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120d2b;--bg2:#0d2a38;--card:rgba(255,255,255,.07);--line:rgba(255,255,255,.12);--tx:#f4f4fb;--mut:#a9b4d0;--gold:#fbbf24;--teal:#34d399;--blue:#38bdf8}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5fb;--bg2:#e6f3f1;--card:#fff;--line:#dfe3ee;--tx:#1b1f33;--mut:#5b6580;--gold:#b7791f;--teal:#0f9d6e;--blue:#0b7fb5}}
+*{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;min-height:100vh;font-family:Cairo,"Noto Naskh Arabic",system-ui,sans-serif;color:var(--tx);background:linear-gradient(160deg,var(--bg),var(--bg2)) fixed;line-height:1.6}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+header{text-align:center;padding:18px 0 8px}
+h1{margin:6px 0 2px;font-size:clamp(24px,6vw,36px);font-weight:800}
+h1 b{color:var(--gold)}
+.sub{color:var(--mut);margin:0}
+.count{margin:18px auto 6px;display:inline-flex;gap:10px;align-items:baseline;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 22px}
+.count .n{font-size:38px;font-weight:800;color:var(--gold);line-height:1}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.tile .v{font-size:26px;font-weight:800;color:var(--teal)}
+.tile .l{font-size:13px;color:var(--mut)}
+nav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+nav button{flex:none;font:inherit;font-weight:600;color:var(--tx);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;cursor:pointer}
+nav button[aria-selected=true]{background:var(--gold);color:#241a00;border-color:var(--gold)}
+nav button:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+li{display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+li .r{font-size:22px;text-align:center;font-weight:800;color:var(--mut)}
+li .nm{font-weight:600}
+li .tk{display:block;font-size:12px;color:var(--mut);font-weight:400}
+li .vl{font-weight:800;color:var(--gold);white-space:nowrap}
+li:nth-child(-n+3){border-color:var(--gold)}
+.bar{height:10px;border-radius:99px;background:var(--line);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--blue));border-radius:99px}
+.trk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+.trk div{display:flex;justify-content:space-between}
+.empty{text-align:center;color:var(--mut);padding:28px 0}
+.cta{margin:28px 0 8px;text-align:center}
+.cta a{display:inline-block;background:var(--gold);color:#241a00;text-decoration:none;font-weight:800;border-radius:14px;padding:12px 22px;margin:4px}
+.cta a.alt{background:transparent;color:var(--tx);border:1px solid var(--line)}
+footer{text-align:center;color:var(--mut);font-size:13px;margin-top:22px}
+@media (max-width:520px){.tiles{grid-template-columns:1fr 1fr 1fr}.tile .v{font-size:20px}.tile .l{font-size:11px}}
+@media (prefers-reduced-motion:no-preference){.bar i{transition:width .8s}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>⚔️ جيل <b>المهام الصعبة</b></h1>
+    <p class="sub">لوحة الشرف — 3 ثانوي 2027</p>
+    <div class="count" id="count" hidden><span class="n" id="days">0</span><span>يوم على الامتحانات</span></div>
+  </header>
+
+  <section class="tiles" aria-label="إحصائيات عامة">
+    <div class="tile"><div class="v" id="t-students">—</div><div class="l">طالب في البوت</div></div>
+    <div class="tile"><div class="v" id="t-active">—</div><div class="l">نشيط الأسبوع ده</div></div>
+    <div class="tile"><div class="v" id="t-hours">—</div><div class="l">ساعة مذاكرة الأسبوع</div></div>
+  </section>
+
+  <nav role="tablist" aria-label="الأقسام" id="tabs"></nav>
+  <main id="panel" role="tabpanel" aria-live="polite"><p class="empty">جاري التحميل…</p></main>
+
+  <div class="cta">
+    <a href="https://t.me/A7med_1bot" rel="noopener">🤖 ابدأ مع البوت</a>
+    <a class="alt" href="https://t.me/o_oj5_d" rel="noopener">👥 انضم للجروب</a>
+  </div>
+  <footer>
+    <div id="updated"></div>
+    <div>الأسماء مختصرة (الاسم الأول وحرف). عايز تخفي اسمك؟ اكتب <span dir="ltr" style="display:inline-block;unicode-bidi:bidi-override">/hideme</span> للبوت.</div>
+  </footer>
+</div>
+<script>
+const TABS=[
+  {k:"week",t:"📅 أبطال الأسبوع",u:"نقطة"},
+  {k:"score",t:"🏆 الترتيب العام",u:"نقطة"},
+  {k:"study",t:"⏱ ساعات المذاكرة",u:"دقيقة",fmt:v=>v>=60?(Math.floor(v/60)+" س "+(v%60?v%60+" د":"")).trim():v+" د"},
+  {k:"camps",t:"🏕 أبطال المعسكرات",u:"معسكر"},
+  {k:"streak",t:"🔥 السلاسل",u:"يوم"},
+  {k:"tracks",t:"⚔️ تحدّي الشعب"}
+];
+const $=s=>document.querySelector(s), nf=new Intl.NumberFormat("ar-EG");
+const MEDAL=["🥇","🥈","🥉"];
+let DATA=null, cur="week";
+function render(){
+  const p=$("#panel"); p.replaceChildren();
+  if(!DATA){p.innerHTML='<p class="empty">مفيش بيانات لسه. ارجع بعد شوية.</p>';return}
+  if(cur==="tracks"){
+    const rows=DATA.tracks||[]; if(!rows.length){p.innerHTML='<p class="empty">لسه مفيش شعب مسجّلة.</p>';return}
+    const max=Math.max(...rows.map(r=>r.score),1);
+    rows.forEach(r=>{const d=document.createElement("div");d.className="trk";
+      d.innerHTML='<div><b></b><span></span></div><div class="bar"><i></i></div>';
+      d.querySelector("b").textContent=r.name;
+      d.querySelector("span").textContent=nf.format(r.score)+" نقطة · "+nf.format(r.students)+" طالب";
+      d.querySelector("i").style.width=Math.round(r.score/max*100)+"%";p.append(d)});
+    return;
+  }
+  const tab=TABS.find(x=>x.k===cur), rows=(DATA.leaders||{})[cur]||[];
+  if(!rows.length){p.innerHTML='<p class="empty">لسه مفيش حد في القايمة دي — كون أول واحد! 💪</p>';return}
+  const ol=document.createElement("ol");
+  rows.forEach((r,i)=>{const li=document.createElement("li");
+    li.innerHTML='<span class="r"></span><span class="nm"><span></span><span class="tk"></span></span><span class="vl"></span>';
+    li.querySelector(".r").textContent=MEDAL[i]||nf.format(i+1);
+    li.querySelector(".nm span").textContent=r.name+(r.badges?" "+r.badges:"");
+    li.querySelector(".tk").textContent=r.track||"";
+    li.querySelector(".vl").textContent=tab.fmt?tab.fmt(r.value):nf.format(r.value)+" "+tab.u;
+    ol.append(li)});
+  p.append(ol);
+}
+function tabs(){
+  const n=$("#tabs");
+  TABS.forEach(t=>{const b=document.createElement("button");b.role="tab";b.textContent=t.t;
+    b.setAttribute("aria-selected",t.k===cur);
+    b.onclick=()=>{cur=t.k;[...n.children].forEach(c=>c.setAttribute("aria-selected",c===b));render()};n.append(b)});
+}
+function fill(d){
+  DATA=d;
+  if(d.exam&&d.exam.days>=0){$("#count").hidden=false;$("#days").textContent=nf.format(d.exam.days)}
+  const t=d.totals||{};
+  $("#t-students").textContent=nf.format(t.students||0);$("#t-active").textContent=nf.format(t.active_week||0);
+  $("#t-hours").textContent=nf.format(t.study_hours_week||0);
+  if(d.updated){const x=new Date(d.updated);$("#updated").textContent="آخر تحديث: "+x.toLocaleString("ar-EG",{dateStyle:"medium",timeStyle:"short"})}
+  render();
+}
+tabs();
+fetch("data.json?"+Date.now()).then(r=>r.ok?r.json():Promise.reject()).then(fill).catch(()=>{DATA=null;render()});
+</script>
+</body>
+</html>
