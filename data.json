@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T15:06+02:00",
+ "updated": "2026-12-15T16:06+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 193
  },
  "totals": {
-  "students": 356,
+  "students": 358,
   "active_week": 7,
   "study_hours_week": 5
  },
@@ -32,7 +32,7 @@
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
     "track": "علمي علوم",
-    "value": 58,
+    "value": 59,
     "badges": "🔥🎯🏹"
    },
    {
@@ -56,7 +56,7 @@
    {
     "name": "هل ص.",
     "track": "أدبي",
-    "value": 29,
+    "value": 30,
     "badges": "🔥🎯"
    },
    {
@@ -74,7 +74,7 @@
    {
     "name": "𝑮𝒂𝒍𝒕𝒂",
     "track": "علمي علوم",
-    "value": 15,
+    "value": 16,
     "badges": "🔥🎯"
    },
    {
@@ -106,7 +106,7 @@
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
     "track": "علمي علوم",
-    "value": 730,
+    "value": 731,
     "badges": "🔥🎯🏹"
    },
    {
@@ -160,7 +160,7 @@
    {
     "name": "هل ص.",
     "track": "أدبي",
-    "value": 229,
+    "value": 230,
     "badges": "🔥🎯"
    },
    {
@@ -171,7 +171,7 @@
    },
    {
     "name": "Ibrahim",
-    "track": "",
+    "track": "علمي علوم",
     "value": 181,
     "badges": "🔥🎯"
    },
@@ -184,7 +184,7 @@
    {
     "name": "𝑮𝒂𝒍𝒕𝒂",
     "track": "علمي علوم",
-    "value": 171,
+    "value": 172,
     "badges": "🔥🎯"
    },
    {
@@ -221,7 +221,7 @@
    },
    {
     "name": "Ibrahim",
-    "track": "",
+    "track": "علمي علوم",
     "value": 25,
     "badges": "🔥🎯"
    },
@@ -286,7 +286,7 @@
    {
     "name": "الن ق.",
     "track": "أدبي",
-    "value": 5,
+    "value": 6,
     "badges": "🔰🎯"
    },
    {
@@ -306,6 +306,12 @@
     "track": "",
     "value": 5,
     "badges": "🎯"
+   },
+   {
+    "name": "Aalaa",
+    "track": "علمي علوم",
+    "value": 4,
+    "badges": "🔥🎯🏹"
    },
    {
     "name": "Hind E.",
@@ -342,30 +348,24 @@
     "track": "",
     "value": 4,
     "badges": ""
-   },
-   {
-    "name": "Aalaa",
-    "track": "علمي علوم",
-    "value": 3,
-    "badges": "🔥🎯🏹"
    }
   ]
  },
  "tracks": [
   {
    "name": "علمي علوم",
-   "students": 39,
-   "score": 3573
+   "students": 41,
+   "score": 3756
   },
   {
    "name": "علمي رياضة",
    "students": 12,
-   "score": 1039
+   "score": 1040
   },
   {
    "name": "أدبي",
    "students": 7,
-   "score": 320
+   "score": 321
   },
   {
    "name": "أزهري",
