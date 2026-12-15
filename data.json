@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-15T13:06+02:00",
+ "updated": "2026-12-15T14:06+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 193
  },
  "totals": {
   "students": 355,
-  "active_week": 6,
+  "active_week": 7,
   "study_hours_week": 5
  },
  "leaders": {
@@ -78,6 +78,12 @@
     "badges": "🔥🎯"
    },
    {
+    "name": "Mennatuallah",
+    "track": "علمي رياضة",
+    "value": 15,
+    "badges": ""
+   },
+   {
     "name": "الن ق.",
     "track": "أدبي",
     "value": 14,
@@ -94,12 +100,6 @@
     "track": "",
     "value": 12,
     "badges": "🎯🏹"
-   },
-   {
-    "name": "𝒥𝒶𝓃𝓃𝒶𝓉",
-    "track": "علمي رياضة",
-    "value": 12,
-    "badges": ""
    }
   ],
   "score": [
@@ -224,6 +224,12 @@
     "track": "",
     "value": 25,
     "badges": "🔥🎯"
+   },
+   {
+    "name": "Mennatuallah",
+    "track": "علمي رياضة",
+    "value": 25,
+    "badges": ""
    },
    {
     "name": "𝑅𝑎ℎ𝑚𝑎",
@@ -354,7 +360,7 @@
   {
    "name": "علمي رياضة",
    "students": 12,
-   "score": 1024
+   "score": 1039
   },
   {
    "name": "أدبي",
