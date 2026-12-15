@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T14:06+02:00",
+ "updated": "2026-12-15T15:06+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 193
  },
  "totals": {
-  "students": 355,
+  "students": 356,
   "active_week": 7,
   "study_hours_week": 5
  },
@@ -14,7 +14,7 @@
    {
     "name": "صابر",
     "track": "علمي علوم",
-    "value": 109,
+    "value": 121,
     "badges": "🎯"
    },
    {
@@ -124,7 +124,7 @@
    {
     "name": "صابر",
     "track": "علمي علوم",
-    "value": 349,
+    "value": 361,
     "badges": "🎯"
    },
    {
@@ -332,6 +332,12 @@
     "badges": "🎯"
    },
    {
+    "name": "صابر",
+    "track": "علمي علوم",
+    "value": 4,
+    "badges": "🎯"
+   },
+   {
     "name": "ف ا.",
     "track": "",
     "value": 4,
@@ -342,12 +348,6 @@
     "track": "علمي علوم",
     "value": 3,
     "badges": "🔥🎯🏹"
-   },
-   {
-    "name": "Aya",
-    "track": "علمي علوم",
-    "value": 3,
-    "badges": ""
    }
   ]
  },
@@ -355,7 +355,7 @@
   {
    "name": "علمي علوم",
    "students": 39,
-   "score": 3561
+   "score": 3573
   },
   {
    "name": "علمي رياضة",
