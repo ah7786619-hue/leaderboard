@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T01:13+02:00",
+ "updated": "2026-12-16T05:13+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 192
  },
  "totals": {
-  "students": 372,
+  "students": 373,
   "active_week": 8,
   "study_hours_week": 5
  },
@@ -14,31 +14,31 @@
    {
     "name": "صابر",
     "track": "علمي علوم",
-    "value": 206,
+    "value": 219,
     "badges": "🎯🏹"
    },
    {
     "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
     "track": "علمي علوم",
-    "value": 137,
+    "value": 140,
     "badges": "🎯"
    },
    {
     "name": "EMB",
     "track": "",
-    "value": 119,
+    "value": 136,
     "badges": "🎯"
    },
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
     "track": "علمي علوم",
-    "value": 112,
+    "value": 132,
     "badges": "🔥🎯🏹"
    },
    {
     "name": "Aalaa",
     "track": "علمي علوم",
-    "value": 89,
+    "value": 107,
     "badges": "🔥🎯🏹"
    },
    {
@@ -60,6 +60,12 @@
     "badges": "🔥🎯"
    },
    {
+    "name": "طالب",
+    "track": "علمي علوم",
+    "value": 51,
+    "badges": ""
+   },
+   {
     "name": "𓆩M𓆪",
     "track": "",
     "value": 42,
@@ -78,12 +84,6 @@
     "badges": "🔥🎯"
    },
    {
-    "name": "طالب",
-    "track": "علمي علوم",
-    "value": 31,
-    "badges": ""
-   },
-   {
     "name": "𝓓𝓻 𝓗.",
     "track": "علمي علوم",
     "value": 31,
@@ -92,21 +92,21 @@
    {
     "name": "𝑨𝒉𝒎𝒆𝒅 آ.",
     "track": "علمي علوم",
-    "value": 29,
+    "value": 30,
     "badges": "🎯"
    },
    {
-    "name": "M",
-    "track": "",
-    "value": 17,
-    "badges": "🎯"
+    "name": "Rodina",
+    "track": "علمي علوم",
+    "value": 26,
+    "badges": ""
    }
   ],
   "score": [
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
     "track": "علمي علوم",
-    "value": 784,
+    "value": 804,
     "badges": "🔥🎯🏹"
    },
    {
@@ -118,19 +118,19 @@
    {
     "name": "Aalaa",
     "track": "علمي علوم",
-    "value": 471,
+    "value": 489,
     "badges": "🔥🎯🏹"
    },
    {
     "name": "صابر",
     "track": "علمي علوم",
-    "value": 446,
+    "value": 459,
     "badges": "🎯🏹"
    },
    {
     "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
     "track": "علمي علوم",
-    "value": 397,
+    "value": 400,
     "badges": "🎯"
    },
    {
@@ -268,7 +268,7 @@
    {
     "name": "المطور",
     "track": "علمي رياضة",
-    "value": 18,
+    "value": 19,
     "badges": "🔰🔥🎯"
    },
    {
@@ -361,12 +361,12 @@
   {
    "name": "علمي علوم",
    "students": 41,
-   "score": 4170
+   "score": 4263
   },
   {
    "name": "علمي رياضة",
    "students": 12,
-   "score": 1100
+   "score": 1102
   },
   {
    "name": "أدبي",
