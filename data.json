@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T23:32+02:00",
+ "updated": "2026-12-17T00:32+02:00",
  "exam": {
   "date": "2027-06-26",
-  "days": 192
+  "days": 191
  },
  "totals": {
   "students": 379,
@@ -202,6 +202,12 @@
     "badges": "🔰🔥🎯"
    },
    {
+    "name": "Mustafa B.",
+    "track": "علمي رياضة",
+    "value": 50,
+    "badges": "🎯"
+   },
+   {
     "name": "𝕰𝖗𝖎𝖓𝖞",
     "track": "علمي رياضة",
     "value": 50,
@@ -218,12 +224,6 @@
     "track": "أدبي",
     "value": 25,
     "badges": "🔰🔥🎯"
-   },
-   {
-    "name": "Mustafa B.",
-    "track": "علمي رياضة",
-    "value": 25,
-    "badges": "🎯"
    },
    {
     "name": "Ibrahim",
@@ -290,12 +290,6 @@
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "أحمــــــ ـ.",
-    "track": "علمي علوم",
-    "value": 12,
-    "badges": "🔥🎯"
-   },
-   {
     "name": "الن ق.",
     "track": "أدبي",
     "value": 7,
@@ -356,10 +350,16 @@
     "badges": "🎯🏹"
    },
    {
-    "name": "ف ا.",
-    "track": "",
+    "name": "𝑨𝒉𝒎𝒆𝒅 آ.",
+    "track": "علمي علوم",
     "value": 5,
     "badges": "🎯"
+   },
+   {
+    "name": "Jana",
+    "track": "",
+    "value": 4,
+    "badges": ""
    }
   ]
  },
