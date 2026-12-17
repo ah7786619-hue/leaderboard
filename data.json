@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T18:32+02:00",
+ "updated": "2026-12-17T19:32+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 191
  },
  "totals": {
-  "students": 394,
+  "students": 397,
   "active_week": 9,
   "study_hours_week": 8
  },
@@ -292,7 +292,7 @@
    {
     "name": "الن ق.",
     "track": "أدبي",
-    "value": 7,
+    "value": 8,
     "badges": "🔰🔥🎯"
    },
    {
@@ -367,7 +367,7 @@
   {
    "name": "علمي علوم",
    "students": 41,
-   "score": 4316
+   "score": 4333
   },
   {
    "name": "علمي رياضة",
