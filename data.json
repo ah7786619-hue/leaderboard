@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T09:54+02:00",
+ "updated": "2026-12-19T13:54+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 189
  },
  "totals": {
-  "students": 428,
+  "students": 430,
   "active_week": 12,
   "study_hours_week": 10
  },
@@ -320,16 +320,16 @@
     "badges": "🎯"
    },
    {
+    "name": "자나트",
+    "track": "علمي رياضة",
+    "value": 6,
+    "badges": ""
+   },
+   {
     "name": "Jana",
     "track": "علمي علوم",
     "value": 5,
     "badges": "🎯"
-   },
-   {
-    "name": "자나트",
-    "track": "علمي رياضة",
-    "value": 5,
-    "badges": ""
    },
    {
     "name": "yara G.",
