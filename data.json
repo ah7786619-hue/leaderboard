@@ -1,16 +1,59 @@
 {
- "updated": "2026-12-19T01:54+02:00",
+ "updated": "2026-12-19T02:54+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 189
  },
  "totals": {
-  "students": 424,
-  "active_week": 10,
-  "study_hours_week": 9
+  "students": 426,
+  "active_week": 11,
+  "study_hours_week": 10
  },
  "leaders": {
-  "week": [],
+  "week": [
+   {
+    "name": "A l.",
+    "track": "",
+    "value": 65,
+    "badges": "🎯"
+   },
+   {
+    "name": "Mostafa",
+    "track": "",
+    "value": 53,
+    "badges": "🔥🎯"
+   },
+   {
+    "name": "Aalaa",
+    "track": "علمي علوم",
+    "value": 48,
+    "badges": "🔥🎯🏹"
+   },
+   {
+    "name": "ف ا.",
+    "track": "",
+    "value": 36,
+    "badges": "🎯"
+   },
+   {
+    "name": "Shahd A.",
+    "track": "علمي علوم",
+    "value": 18,
+    "badges": ""
+   },
+   {
+    "name": "maloka",
+    "track": "",
+    "value": 6,
+    "badges": ""
+   },
+   {
+    "name": "𝓗𝓪𝓫𝓲𝓫𝓪",
+    "track": "",
+    "value": 6,
+    "badges": ""
+   }
+  ],
   "score": [
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
@@ -27,7 +70,7 @@
    {
     "name": "Aalaa",
     "track": "علمي علوم",
-    "value": 572,
+    "value": 620,
     "badges": "🔥🎯🏹"
    },
    {
@@ -163,6 +206,12 @@
     "track": "",
     "value": 25,
     "badges": ""
+   },
+   {
+    "name": "𝑀𝒶𝓁𝒶𝓀",
+    "track": "",
+    "value": 25,
+    "badges": ""
    }
   ],
   "camps": [
@@ -205,16 +254,22 @@
     "badges": "🔰🔥🎯🏹"
    },
    {
+    "name": "Mostafa",
+    "track": "",
+    "value": 10,
+    "badges": "🔥🎯"
+   },
+   {
     "name": "الن ق.",
     "track": "أدبي",
     "value": 9,
     "badges": "🔰🔥🎯"
    },
    {
-    "name": "Mostafa",
-    "track": "",
-    "value": 9,
-    "badges": "🔥🎯"
+    "name": "Aalaa",
+    "track": "علمي علوم",
+    "value": 8,
+    "badges": "🔥🎯🏹"
    },
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
@@ -235,12 +290,6 @@
     "badges": "🔥🎯"
    },
    {
-    "name": "Aalaa",
-    "track": "علمي علوم",
-    "value": 7,
-    "badges": "🔥🎯🏹"
-   },
-   {
     "name": "صابر",
     "track": "علمي علوم",
     "value": 7,
@@ -255,7 +304,7 @@
    {
     "name": "EMB",
     "track": "",
-    "value": 5,
+    "value": 6,
     "badges": "🎯"
    },
    {
@@ -282,7 +331,7 @@
   {
    "name": "علمي علوم",
    "students": 45,
-   "score": 5220
+   "score": 5286
   },
   {
    "name": "علمي رياضة",
