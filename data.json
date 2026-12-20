@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T01:54+02:00",
+ "updated": "2026-12-20T02:54+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 188
  },
  "totals": {
-  "students": 436,
+  "students": 438,
   "active_week": 13,
   "study_hours_week": 11
  },
