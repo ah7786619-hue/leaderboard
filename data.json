@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T00:57+02:00",
+ "updated": "2026-12-23T01:57+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 185
  },
  "totals": {
-  "students": 494,
+  "students": 495,
   "active_week": 27,
   "study_hours_week": 21
  },
@@ -32,7 +32,7 @@
    {
     "name": "𝕰𝖗𝖎𝖓𝖞",
     "track": "علمي رياضة",
-    "value": 225,
+    "value": 226,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -68,13 +68,13 @@
    {
     "name": "Rodina",
     "track": "علمي علوم",
-    "value": 105,
+    "value": 109,
     "badges": "🎯"
    },
    {
     "name": "لـوسـيـنـدا",
     "track": "",
-    "value": 101,
+    "value": 107,
     "badges": "🔰🎯"
    },
    {
@@ -112,7 +112,7 @@
    {
     "name": "𝕰𝖗𝖎𝖓𝖞",
     "track": "علمي رياضة",
-    "value": 924,
+    "value": 925,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -475,12 +475,12 @@
   {
    "name": "علمي علوم",
    "students": 51,
-   "score": 6464
+   "score": 6473
   },
   {
    "name": "علمي رياضة",
    "students": 15,
-   "score": 1727
+   "score": 1728
   },
   {
    "name": "أدبي",
@@ -489,7 +489,7 @@
   },
   {
    "name": "أزهري",
-   "students": 4,
+   "students": 5,
    "score": 33
   }
  ]
