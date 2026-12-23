@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T18:49+02:00",
+ "updated": "2026-12-23T19:49+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 185
  },
  "totals": {
-  "students": 502,
+  "students": 503,
   "active_week": 27,
   "study_hours_week": 21
  },
@@ -20,7 +20,7 @@
    {
     "name": "𝑮𝒂𝒍𝒕𝒂",
     "track": "علمي علوم",
-    "value": 260,
+    "value": 264,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -124,7 +124,7 @@
    {
     "name": "𝑮𝒂𝒍𝒕𝒂",
     "track": "علمي علوم",
-    "value": 609,
+    "value": 613,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -475,7 +475,7 @@
   {
    "name": "علمي علوم",
    "students": 52,
-   "score": 6708
+   "score": 6712
   },
   {
    "name": "علمي رياضة",
