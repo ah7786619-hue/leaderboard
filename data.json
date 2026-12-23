@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T16:49+02:00",
+ "updated": "2026-12-23T17:38+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 185
  },
  "totals": {
-  "students": 500,
+  "students": 502,
   "active_week": 27,
   "study_hours_week": 21
  },
@@ -14,7 +14,7 @@
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
     "track": "علمي علوم",
-    "value": 360,
+    "value": 374,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -24,28 +24,28 @@
     "badges": "🔥🎯🏹"
    },
    {
-    "name": "𝑮𝒂𝒍𝒕𝒂",
-    "track": "علمي علوم",
-    "value": 236,
+    "name": "𝕰𝖗𝖎𝖓𝖞",
+    "track": "علمي رياضة",
+    "value": 245,
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "𝕰𝖗𝖎𝖓𝖞",
-    "track": "علمي رياضة",
-    "value": 227,
+    "name": "𝑮𝒂𝒍𝒕𝒂",
+    "track": "علمي علوم",
+    "value": 241,
     "badges": "🔰🔥🎯🏹"
+   },
+   {
+    "name": "Mostafa",
+    "track": "",
+    "value": 197,
+    "badges": "🔥🎯"
    },
    {
     "name": "Sagda M.",
     "track": "",
     "value": 188,
     "badges": "🔰🎯"
-   },
-   {
-    "name": "Mostafa",
-    "track": "",
-    "value": 184,
-    "badges": "🔥🎯"
    },
    {
     "name": "Mariam A.",
@@ -68,7 +68,7 @@
    {
     "name": "Rodina",
     "track": "علمي علوم",
-    "value": 109,
+    "value": 115,
     "badges": "🎯"
    },
    {
@@ -92,7 +92,7 @@
    {
     "name": "الن ق.",
     "track": "أدبي",
-    "value": 52,
+    "value": 53,
     "badges": "🔰🔥🎯"
    },
    {
@@ -106,13 +106,13 @@
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎",
     "track": "علمي علوم",
-    "value": 1322,
+    "value": 1336,
     "badges": "🔰🔥🎯🏹"
    },
    {
     "name": "𝕰𝖗𝖎𝖓𝖞",
     "track": "علمي رياضة",
-    "value": 926,
+    "value": 944,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -124,7 +124,7 @@
    {
     "name": "𝑮𝒂𝒍𝒕𝒂",
     "track": "علمي علوم",
-    "value": 585,
+    "value": 590,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -158,15 +158,15 @@
     "badges": "🎯"
    },
    {
-    "name": "هل ص.",
-    "track": "أدبي",
-    "value": 273,
+    "name": "Mostafa",
+    "track": "",
+    "value": 281,
     "badges": "🔥🎯"
    },
    {
-    "name": "Mostafa",
-    "track": "",
-    "value": 268,
+    "name": "هل ص.",
+    "track": "أدبي",
+    "value": 273,
     "badges": "🔥🎯"
    },
    {
@@ -475,17 +475,17 @@
   {
    "name": "علمي علوم",
    "students": 51,
-   "score": 6489
+   "score": 6528
   },
   {
    "name": "علمي رياضة",
    "students": 15,
-   "score": 1729
+   "score": 1747
   },
   {
    "name": "أدبي",
    "students": 8,
-   "score": 468
+   "score": 469
   },
   {
    "name": "أزهري",
