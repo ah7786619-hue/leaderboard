@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T02:47+02:00",
+ "updated": "2026-12-24T18:47+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 184
  },
  "totals": {
-  "students": 508,
+  "students": 510,
   "active_week": 27,
   "study_hours_week": 20
  },
@@ -256,7 +256,7 @@
     "badges": ""
    },
    {
-    "name": "EMB",
+    "name": "Από α.",
     "track": "",
     "value": 25,
     "badges": "🔰🎯"
@@ -318,7 +318,7 @@
     "badges": "🔰🎯"
    },
    {
-    "name": "EMB",
+    "name": "Από α.",
     "track": "",
     "value": 1,
     "badges": "🔰🎯"
