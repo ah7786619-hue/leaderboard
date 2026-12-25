@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-25T12:33+02:00",
+ "updated": "2026-12-25T13:33+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 183
  },
  "totals": {
-  "students": 518,
+  "students": 519,
   "active_week": 25,
   "study_hours_week": 18
  },
@@ -392,16 +392,16 @@
     "badges": "🔰🔥🎯🏹"
    },
    {
+    "name": "𝐻𝑜𝓈𝓃ℯ𝓎 𝟏.",
+    "track": "علمي علوم",
+    "value": 15,
+    "badges": "🔰🔥🎯🏹"
+   },
+   {
     "name": "Mostafa",
     "track": "",
     "value": 15,
     "badges": "🔥🎯"
-   },
-   {
-    "name": "𝐻𝑜𝓈𝓃ℯ𝓎 𝟏.",
-    "track": "علمي علوم",
-    "value": 14,
-    "badges": "🔰🔥🎯🏹"
    },
    {
     "name": "Hind E.",
@@ -440,16 +440,16 @@
     "badges": "🔥🎯"
    },
    {
+    "name": "الن ق.",
+    "track": "أدبي",
+    "value": 6,
+    "badges": "🔰🔥🎯"
+   },
+   {
     "name": "Osho H.",
     "track": "",
     "value": 6,
     "badges": "🎯"
-   },
-   {
-    "name": "الن ق.",
-    "track": "أدبي",
-    "value": 5,
-    "badges": "🔰🔥🎯"
    },
    {
     "name": "خــــ𝑩𝑨𝑻ــفاش ヤ.",
