@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-27T22:41+02:00",
+ "updated": "2026-12-27T23:41+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 181
  },
  "totals": {
-  "students": 532,
+  "students": 535,
   "active_week": 18,
   "study_hours_week": 10
  },
  "leaders": {
   "week": [
+   {
+    "name": "م ر.",
+    "track": "",
+    "value": 72,
+    "badges": "🔰🔥🎯🏹"
+   },
+   {
+    "name": "𝑮𝒂𝒍𝒕𝒂 𝟭.",
+    "track": "علمي علوم",
+    "value": 59,
+    "badges": "🔰🔥🎯🏹"
+   },
    {
     "name": "𝐀𝐝𝐚𝐦",
     "track": "علمي رياضة",
@@ -18,9 +30,27 @@
     "badges": ""
    },
    {
-    "name": "Mariam A.",
+    "name": "سوكونا",
     "track": "",
-    "value": 47,
+    "value": 46,
+    "badges": ""
+   },
+   {
+    "name": "Aalaa",
+    "track": "علمي علوم",
+    "value": 43,
+    "badges": "🔥🎯🏹"
+   },
+   {
+    "name": "yara G.",
+    "track": "علمي رياضة",
+    "value": 42,
+    "badges": "🔰🔥🎯"
+   },
+   {
+    "name": "محمد ح.",
+    "track": "",
+    "value": 40,
     "badges": "🔰🔥🎯"
    },
    {
@@ -28,30 +58,6 @@
     "track": "علمي علوم",
     "value": 39,
     "badges": "🔰🎯"
-   },
-   {
-    "name": "𝑮𝒂𝒍𝒕𝒂 𝟱.",
-    "track": "علمي علوم",
-    "value": 39,
-    "badges": "🔰🔥🎯🏹"
-   },
-   {
-    "name": "𝓼𝓪𝓰𝓭𝓪",
-    "track": "",
-    "value": 39,
-    "badges": "🔰🔥🎯"
-   },
-   {
-    "name": "yara G.",
-    "track": "علمي رياضة",
-    "value": 38,
-    "badges": "🔰🔥🎯"
-   },
-   {
-    "name": "سوكونا",
-    "track": "",
-    "value": 33,
-    "badges": ""
    },
    {
     "name": "𝕰𝖗𝖎𝖓𝖞",
@@ -66,21 +72,27 @@
     "badges": ""
    },
    {
+    "name": "A l.",
+    "track": "",
+    "value": 16,
+    "badges": "🎯"
+   },
+   {
     "name": "𝓙𝓪𝓷𝓷𝓪𝓽",
     "track": "علمي رياضة",
     "value": 16,
     "badges": "🔰🔥🎯"
    },
    {
-    "name": "Aalaa",
+    "name": "𝙈𝙞𝙙𝙤",
     "track": "علمي علوم",
     "value": 12,
-    "badges": "🔥🎯🏹"
+    "badges": "🔥🎯"
    },
    {
     "name": "لـوسـيـنـدا",
     "track": "علمي علوم",
-    "value": 10,
+    "value": 12,
     "badges": "🔰🔥🎯"
    },
    {
@@ -88,18 +100,6 @@
     "track": "",
     "value": 9,
     "badges": ""
-   },
-   {
-    "name": "Hind E.",
-    "track": "علمي علوم",
-    "value": 5,
-    "badges": "🔰🔥🎯🏹"
-   },
-   {
-    "name": "Rodina",
-    "track": "علمي علوم",
-    "value": 5,
-    "badges": "🔥🎯"
    }
   ],
   "score": [
@@ -118,13 +118,13 @@
    {
     "name": "Aalaa",
     "track": "علمي علوم",
-    "value": 886,
+    "value": 917,
     "badges": "🔥🎯🏹"
    },
    {
-    "name": "𝑮𝒂𝒍𝒕𝒂 𝟱.",
+    "name": "𝑮𝒂𝒍𝒕𝒂 𝟭.",
     "track": "علمي علوم",
-    "value": 788,
+    "value": 808,
     "badges": "🔰🔥🎯🏹"
    },
    {
@@ -136,14 +136,14 @@
    {
     "name": "Hind E.",
     "track": "علمي علوم",
-    "value": 516,
+    "value": 517,
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "Mariam A.",
+    "name": "م ر.",
     "track": "",
-    "value": 459,
-    "badges": "🔰🔥🎯"
+    "value": 484,
+    "badges": "🔰🔥🎯🏹"
    },
    {
     "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
@@ -152,9 +152,9 @@
     "badges": "🔰🎯"
    },
    {
-    "name": "𝓼𝓪𝓰𝓭𝓪",
+    "name": "محمد ح.",
     "track": "",
-    "value": 326,
+    "value": 327,
     "badges": "🔰🔥🎯"
    },
    {
@@ -250,16 +250,16 @@
     "badges": "🔰🎯"
    },
    {
-    "name": "𝑮𝒂𝒍𝒕𝒂 𝟱.",
+    "name": "𝑮𝒂𝒍𝒕𝒂 𝟭.",
     "track": "علمي علوم",
     "value": 25,
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "Mariam A.",
+    "name": "م ر.",
     "track": "",
     "value": 25,
-    "badges": "🔰🔥🎯"
+    "badges": "🔰🔥🎯🏹"
    },
    {
     "name": "اللهم ص.",
@@ -274,7 +274,7 @@
     "badges": "🔰🔥🎯"
    },
    {
-    "name": "𝓼𝓪𝓰𝓭𝓪",
+    "name": "محمد ح.",
     "track": "",
     "value": 25,
     "badges": "🔰🔥🎯"
@@ -318,7 +318,7 @@
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "𝑮𝒂𝒍𝒕𝒂 𝟱.",
+    "name": "𝑮𝒂𝒍𝒕𝒂 𝟭.",
     "track": "علمي علوم",
     "value": 2,
     "badges": "🔰🔥🎯🏹"
@@ -398,25 +398,25 @@
     "badges": "🔥🎯"
    },
    {
+    "name": "Hind E.",
+    "track": "علمي علوم",
+    "value": 17,
+    "badges": "🔰🔥🎯🏹"
+   },
+   {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎 𝟏.",
     "track": "علمي علوم",
     "value": 16,
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "Hind E.",
-    "track": "علمي علوم",
-    "value": 16,
+    "name": "م ر.",
+    "track": "",
+    "value": 13,
     "badges": "🔰🔥🎯🏹"
    },
    {
-    "name": "Mariam A.",
-    "track": "",
-    "value": 13,
-    "badges": "🔰🔥🎯"
-   },
-   {
-    "name": "𝑮𝒂𝒍𝒕𝒂 𝟱.",
+    "name": "𝑮𝒂𝒍𝒕𝒂 𝟭.",
     "track": "علمي علوم",
     "value": 11,
     "badges": "🔰🔥🎯🏹"
@@ -440,7 +440,7 @@
     "badges": "🔰🔥🎯"
    },
    {
-    "name": "𝓼𝓪𝓰𝓭𝓪",
+    "name": "محمد ح.",
     "track": "",
     "value": 8,
     "badges": "🔰🔥🎯"
@@ -475,12 +475,12 @@
   {
    "name": "علمي علوم",
    "students": 54,
-   "score": 7287
+   "score": 7353
   },
   {
    "name": "علمي رياضة",
    "students": 17,
-   "score": 2309
+   "score": 2314
   },
   {
    "name": "أدبي",
