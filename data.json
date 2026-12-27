@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27T22:35+02:00",
+ "updated": "2026-12-27T22:41+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 181
  },
  "totals": {
   "students": 532,
-  "active_week": 15,
-  "study_hours_week": 8
+  "active_week": 18,
+  "study_hours_week": 10
  },
  "leaders": {
   "week": [
@@ -27,7 +27,7 @@
     "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
     "track": "علمي علوم",
     "value": 39,
-    "badges": "🎯"
+    "badges": "🔰🎯"
    },
    {
     "name": "𝑮𝒂𝒍𝒕𝒂 𝟱.",
@@ -149,7 +149,7 @@
     "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
     "track": "علمي علوم",
     "value": 440,
-    "badges": "🎯"
+    "badges": "🔰🎯"
    },
    {
     "name": "𝓼𝓪𝓰𝓭𝓪",
@@ -220,6 +220,24 @@
     "badges": "🔥"
    },
    {
+    "name": "Logina",
+    "track": "",
+    "value": 25,
+    "badges": "🔰"
+   },
+   {
+    "name": "Hind E.",
+    "track": "علمي علوم",
+    "value": 25,
+    "badges": "🔰🔥🎯🏹"
+   },
+   {
+    "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
+    "track": "علمي علوم",
+    "value": 25,
+    "badges": "🔰🎯"
+   },
+   {
     "name": "M",
     "track": "",
     "value": 25,
@@ -266,24 +284,6 @@
     "track": "",
     "value": 25,
     "badges": "🔰"
-   },
-   {
-    "name": "صــــلـــي ع.",
-    "track": "",
-    "value": 25,
-    "badges": "🔰"
-   },
-   {
-    "name": "اللهم ح.",
-    "track": "",
-    "value": 25,
-    "badges": ""
-   },
-   {
-    "name": "Salma",
-    "track": "علمي علوم",
-    "value": 25,
-    "badges": ""
    }
   ],
   "camps": [
@@ -295,6 +295,18 @@
    },
    {
     "name": "𝐻𝑜𝓈𝓃ℯ𝓎 𝟏.",
+    "track": "علمي علوم",
+    "value": 2,
+    "badges": "🔰🔥🎯🏹"
+   },
+   {
+    "name": "Logina",
+    "track": "",
+    "value": 2,
+    "badges": "🔰"
+   },
+   {
+    "name": "Hind E.",
     "track": "علمي علوم",
     "value": 2,
     "badges": "🔰🔥🎯🏹"
@@ -330,16 +342,10 @@
     "badges": "🔰🔥🎯"
    },
    {
-    "name": "Logina",
-    "track": "",
-    "value": 1,
-    "badges": "🔰"
-   },
-   {
-    "name": "Hind E.",
+    "name": "أحـ𝑨𝒉𝒎𝒆𝒅مـد",
     "track": "علمي علوم",
     "value": 1,
-    "badges": "🔰🔥🎯🏹"
+    "badges": "🔰🎯"
    },
    {
     "name": "M",
@@ -368,12 +374,6 @@
    {
     "name": "𝓙𝓪𝓷𝓷𝓪𝓽",
     "track": "علمي رياضة",
-    "value": 1,
-    "badges": "🔰🔥🎯"
-   },
-   {
-    "name": "Mariam A.",
-    "track": "",
     "value": 1,
     "badges": "🔰🔥🎯"
    }
