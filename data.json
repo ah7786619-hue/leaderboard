@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-27T13:09+02:00",
+ "updated": "2026-12-27T15:09+02:00",
  "exam": {
   "date": "2027-06-26",
   "days": 181
  },
  "totals": {
   "students": 532,
-  "active_week": 14,
+  "active_week": 15,
   "study_hours_week": 8
  },
  "leaders": {
@@ -242,6 +242,12 @@
     "track": "",
     "value": 25,
     "badges": "🔰🔥🎯"
+   },
+   {
+    "name": "اللهم ص.",
+    "track": "",
+    "value": 25,
+    "badges": ""
    },
    {
     "name": "yara G.",
